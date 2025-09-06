@@ -1,0 +1,52 @@
+// number
+var age = 99;
+
+// string
+let firstName = "Muktar";
+const lastName = "Yusuf";
+
+// boolean
+const areYouANigerian = true;
+const areYouBritish = false;
+
+// undefined
+let middleName = undefined;
+
+// null
+const schooolAttended = null;
+
+// Object
+const person = {
+  firstName,
+  lastName,
+  middleName,
+  age: age,
+  maritalStatus: "single",
+  stateOfOrigin: "Lagos State",
+};
+
+// Array
+const initialArray = [];
+const myBestFriends = [1, "Muktar", lastName, person, initialArray];
+
+// Function
+function myFirstFunction() {
+  firstName = "Adenike";
+}
+
+const mySecondFunction = () => {
+  // lastName = "Adenike";
+  middleName = "Kehinde";
+
+  person.surname = "Mosope";
+};
+
+const greetUser = () => {
+  const KEYWORD = "MAY"
+
+  const promptedUsername = prompt("What is your Name?");  
+  const usernameEL = document.getElementById("user-name");
+
+    usernameEL.textContent = promptedUsername
+
+};
