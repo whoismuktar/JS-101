@@ -42,11 +42,25 @@ const mySecondFunction = () => {
 };
 
 const greetUser = () => {
-  const KEYWORD = "MAY"
+  const KEYWORD = "MAY";
 
-  const promptedUsername = prompt("What is your Name?");  
+  const promptedUsername = prompt("What is your Name?");
   const usernameEL = document.getElementById("user-name");
 
-    usernameEL.textContent = promptedUsername
-
+  usernameEL.textContent = promptedUsername;
 };
+
+async function fetchUsers() {
+  try {
+    const url = "https://jsonplaceholder.typicode.com/users";
+    const response = await fetch(url).json();
+
+    console.log(response);
+
+    console.log("i have a success");
+  } catch (error) {
+    console.log("i have an error ---> ", error);
+  }
+}
+
+fetchUsers();
