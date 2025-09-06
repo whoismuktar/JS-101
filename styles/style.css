@@ -13,7 +13,6 @@ body {
   margin-bottom: 20px;
 }
 
-
 #submit-btn {
   border: none;
   width: 150px;
@@ -22,4 +21,9 @@ body {
   color: #fff;
   border-radius: 5px;
   cursor: pointer;
+}
+
+table {
+  width: 60%;
+  margin: 50px auto;
 }

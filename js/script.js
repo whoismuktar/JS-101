@@ -55,6 +55,32 @@ function populateUsersOnScreen(myUsers) {
 
   const tbody = document.querySelector("#usersTable");
   tbody.innerHTML = "";
+
+  for (let i = 0; i < myUsers.length; i++) {
+    const user = myUsers[i];
+
+    const tr = document.createElement("tr");
+    const nameTd = document.createElement("td");
+    nameTd.textContent = user.name;
+
+    const emailTd = document.createElement("td");
+    emailTd.textContent = user.email;
+
+    const phoneTd = document.createElement("td");
+    phoneTd.textContent = user.phone;
+
+    const companyTd = document.createElement("td");
+    companyTd.textContent = user.company.name;
+
+    tr.appendChild(nameTd);
+    tr.appendChild(emailTd);
+    tr.appendChild(phoneTd);
+    tr.appendChild(companyTd);
+
+    tbody.appendChild(tr)
+  }
+
+  console.log("Hello");
 }
 
 function fetchUsers() {
