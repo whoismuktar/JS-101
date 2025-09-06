@@ -50,17 +50,26 @@ const greetUser = () => {
   usernameEL.textContent = promptedUsername;
 };
 
-async function fetchUsers() {
-  try {
-    const url = "https://jsonplaceholder.typicode.com/users";
-    const response = await fetch(url).json();
+function populateUsersOnScreen(myUsers) {
+  console.log("Users gotten", myUsers);
 
-    console.log(response);
+  const tbody = document.querySelector("#usersTable");
+  tbody.innerHTML = "";
+}
 
-    console.log("i have a success");
-  } catch (error) {
-    console.log("i have an error ---> ", error);
-  }
+function fetchUsers() {
+  const url = "https://jsonplaceholder.typicode.com/users";
+  const response = fetch(url)
+    .then(async (res) => {
+      const users = await res.json();
+
+      console.log("i have a success --->", users);
+
+      populateUsersOnScreen(users);
+    })
+    .catch((error) => {
+      console.log("i have an error ---> ", error);
+    });
 }
 
 fetchUsers();
