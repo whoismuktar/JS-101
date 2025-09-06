@@ -60,6 +60,10 @@ function populateUsersOnScreen(myUsers) {
     const user = myUsers[i];
 
     const tr = document.createElement("tr");
+
+    const snTd = document.createElement("td");
+    snTd.textContent = i + 1;
+
     const nameTd = document.createElement("td");
     nameTd.textContent = user.name;
 
@@ -72,12 +76,13 @@ function populateUsersOnScreen(myUsers) {
     const companyTd = document.createElement("td");
     companyTd.textContent = user.company.name;
 
+    tr.appendChild(snTd);
     tr.appendChild(nameTd);
     tr.appendChild(emailTd);
     tr.appendChild(phoneTd);
     tr.appendChild(companyTd);
 
-    tbody.appendChild(tr)
+    tbody.appendChild(tr);
   }
 
   console.log("Hello");
@@ -85,7 +90,7 @@ function populateUsersOnScreen(myUsers) {
 
 function fetchUsers() {
   const url = "https://jsonplaceholder.typicode.com/users";
-  const response = fetch(url)
+  fetch(url)
     .then(async (res) => {
       const users = await res.json();
 
