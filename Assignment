@@ -1,0 +1,53 @@
+JavaScript Weekend Class
+
+Project Title: Quote Explorer
+
+Objective
+
+Apply the concepts learned during the class — JavaScript fundamentals, DOM manipulation, working with APIs, and error handling — to build a simple but functional web application.
+
+⸻
+
+Project Description
+
+You are required to build a Quote Explorer App that allows users to view random quotes from an API, interact with the DOM, and handle errors gracefully. This project is designed to strengthen your ability to integrate JavaScript logic with real-world data and user interactions.
+
+⸻
+
+Requirements
+	1.	Fetch Data from an API
+	•	Use the Quotable API.
+	•	Display a random quote and its author when the page loads.
+	2.	DOM Interactions
+	•	Add a “New Quote” button to fetch and display another quote.
+	•	Add a “Copy Quote” button to copy the quote text to the clipboard.
+	3.	Error Handling
+	•	Show a clear error message if the API call fails.
+	•	Provide a “Retry” button to attempt fetching again.
+	4.	(Optional Bonus)
+	•	Add a search feature using:
+    https://api.quotable.io/search/quotes?query=keyword
+	•	Allow users to search quotes by keyword (e.g., life, success, coding).
+	•	Add basic styling for a clean user interface.
+
+
+Submission Guidelines
+	•	Create a new GitHub repository named: quote-explorer.
+	•	Include a README.md with:
+	•	A short description of your project.
+	•	Instructions on how to run it.
+	•	Share the repository link with the class group.
+
+Cypress Testing (Introductory)
+
+Create a cypress/e2e/quote.cy.js test file with at least 3 basic test cases:
+	1.	App loads successfully → page shows a quote on first load.
+	2.	New Quote button works → clicking it changes the displayed quote.
+	3.	Error handling works → mock a failed API request using cy.intercept and confirm the error message appears.
+
+(Optional) Add an extra test for the Copy Quote feature if you implement it.
+
+
+
+
+
